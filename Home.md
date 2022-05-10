@@ -19,6 +19,18 @@
 
 เลือกทำ user flow 2 กรณีที่ 2
 
+# Acceptance Test
+**Feature: Cryptocurrency List**\
+\
+Feature นี้เป็นเพียงการแสดงข้อมูลไม่มีการรับค่าใดๆทั้งสิ้น
+- ผู้ใช้ควรจะเห็น CoinList อยู่ในตำแหน่งตามที่ UI Flow ได้ออกไว้
+- For **example picture** means `Sample`
+
+| No. | Case | Description | Expect output |
+|---|---|---|---|
+| 1 | ตัวอักษรที่เป็น Text มีความถูกต้อง | มีการสะกด ความหมาย และการใช้งานที่ถูกต้องต่อบริบทของการใช้งาน | Bitcoin |
+
+
  ## Database
 
 ```
