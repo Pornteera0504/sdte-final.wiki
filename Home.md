@@ -19,4 +19,55 @@
 
 เลือกทำ user flow 2 กรณีที่ 2
 
- 
+ ## Database
+
+```
+เลือกใช้ database ของ Mysql
+```
+
+### table Name -> users
+* เก็บข้อมูลผู้ใช้งาน
+> รายละเอียดของแต่ละ column มีดังนี้
+
+| Field Name     | Description |
+| ----------- | ----------- |
+| id| int AUTO_INCREMENT PRIMARY KEY      |
+| email|  varchar(50)        |
+| password| varchar(100)        |
+| nationality| enum('ไทย', 'อื่นๆ')      |
+| userID| varchar(13)      |
+
+### table Name -> courses
+* เก็บข้อมูลแต่ละหลักสูตร
+> รายละเอียดของแต่ละ column มีดังนี้
+
+| Field Name     | Description |
+| ----------- | ----------- |
+| id| int AUTO_INCREMENT PRIMARY KEY      |
+| faculty_name|  varchar(100)        |
+| course| varchar(255)        |
+| language| enum('หลักสูตรนานาชาติ', 'หลักสูตรไทย')      |
+| open_due_date| varchar(255)      |
+| description| TEXT        |
+| project| int NOT NULL (FK)      |
+| round| int NOT NULL (FK)   |
+
+### table Name -> projects
+* เก็บข้อมูลโครงการการรับนักศึกษา
+> รายละเอียดของแต่ละ column มีดังนี้
+
+| Field Name     | Description |
+| ----------- | ----------- |
+| id| int AUTO_INCREMENT PRIMARY KEY      |
+| project_name|  varchar(100)        |
+
+
+### table Name -> projects
+* เก็บข้อมูลรอบของการรับนักศึกษา
+> รายละเอียดของแต่ละ column มีดังนี้
+
+| Field Name     | Description |
+| ----------- | ----------- |
+| id| int AUTO_INCREMENT PRIMARY KEY      |
+| round_name|  varchar(255)        |
+| semester|  varchar(20)        |
