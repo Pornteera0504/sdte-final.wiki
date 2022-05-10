@@ -16,3 +16,7 @@
 
 ![image not found](https://scontent.xx.fbcdn.net/v/t1.15752-9/278985602_589082092218448_6414782273143635275_n.png?_nc_cat=105&ccb=1-6&_nc_sid=aee45a&_nc_eui2=AeGkQ8yDN239nOafEhiAD5qpioJr9sKY01-Kgmv2wpjTXyKUec7v2ff61Pb_j8DixPtoANSvjw5watJnN9xrLwoj&_nc_ohc=e6ndyNRyCq0AX9vxoCA&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVLM7AsSCGv4n4YB80V_FyvQxAnJ_kKuaV-KnEdC-HZKjA&oe=629FB564)
 
+
+เลือกทำ user flow 2 กรณีที่ 2
+
+ 
